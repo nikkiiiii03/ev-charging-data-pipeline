@@ -1,0 +1,12 @@
+# Allow only the showcase documents and diagrams.
+/*
+!/.gitignore
+!/README.md
+!/docs/
+/docs/*
+!/docs/technical-overview.md
+!/docs/references.md
+!/docs/figures/
+/docs/figures/*
+!/docs/figures/system-architecture.png
+!/docs/figures/conceptual-database-design.png
