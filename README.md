@@ -1,4 +1,4 @@
-# EV Charging Event Storage and Analytics
+# 电动车充电事件存储与分析
 
 [English](#english) | [简体中文](#简体中文) | [繁體中文](#繁體中文)
 
